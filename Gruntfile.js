@@ -4,8 +4,6 @@
  * @package CirrusSearch
  */
 
-/* eslint-env node, es6 */
-
 'use strict';
 
 module.exports = function ( grunt ) {

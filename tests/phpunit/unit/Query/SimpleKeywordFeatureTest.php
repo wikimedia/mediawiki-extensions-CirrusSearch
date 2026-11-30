@@ -209,7 +209,7 @@ class SimpleKeywordFeatureTest extends CirrusTestCase {
 			->willReturnCallback( function ( $warning, ...$params ) use ( $boostedTerm ): void {
 				$this->assertEquals( SimpleKeywordFeature::WARN_MESSAGE_INVALID_BOOST, $warning );
 				$this->assertCount( 1, $params );
-				/** @var $params MessageParam[] */
+				/** @var MessageParam[] $params */
 				$this->assertStringEndsWith( "^{$params[0]->getValue()}", $boostedTerm );
 			} );
 

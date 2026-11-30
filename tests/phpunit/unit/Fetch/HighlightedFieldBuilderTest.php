@@ -79,7 +79,7 @@ class HighlightedFieldBuilderTest extends CirrusTestCase {
 		$this->assertEquals( ExperimentalHighlightedFieldBuilder::EXPERIMENTAL_HL_TYPE, $expField->getHighlighterType() );
 		$this->assertEquals( BaseHighlightedField::FVH_HL_TYPE, $baseField->getHighlighterType() );
 		foreach ( [ $expField, $baseField ] as $field ) {
-			/** @var $field BaseHighlightedField */
+			/** @var BaseHighlightedField $field */
 			$this->assertEquals( BaseHighlightedField::TYPE, $field->getType() );
 			$this->assertEquals( 'myfield', $field->getFieldName() );
 			$this->assertEquals( 'mytarget', $field->getTarget() );

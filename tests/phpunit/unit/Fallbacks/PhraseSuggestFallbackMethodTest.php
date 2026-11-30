@@ -180,7 +180,7 @@ class PhraseSuggestFallbackMethodTest extends FallbackMethodTestBase {
 			->setWithDYMSuggestion( true )
 			->build();
 		/**
-		 * @var $method PhraseSuggestFallbackMethod
+		 * @var PhraseSuggestFallbackMethod $method
 		 */
 		$method = PhraseSuggestFallbackMethod::build( $query, [ 'profile' => 'default' ] );
 		$this->assertNotNull( $method->getSuggestQueries() );

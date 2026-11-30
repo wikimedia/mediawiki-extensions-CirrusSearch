@@ -169,7 +169,7 @@ class RequestLoggerTest extends CirrusIntegrationTestCase {
 	}
 
 	private function runFixture( array $query, $responses, $expectedLogs, $expectedEvent, \Closure $test ) {
-		/** @var $requestLogger RequestLogger */
+		/** @var RequestLogger $requestLogger */
 		if ( is_string( $responses ) ) {
 			[ $loggers, $config, $connection, $transport, $requestLogger ] = $this->buildDependencies( null );
 		} else {

@@ -257,7 +257,16 @@ class SearchRequestLog extends BaseRequestLog {
 		}
 		// Semantic search highlights the best matching passage, found in the inner hits.
 		foreach ( $hit['inner_hits'] ?? [] as $innerHits ) {
-			foreach ( $innerHits['hits']['hits'][0]['highlight'] ?? [] as $field => $fragments ) {
+			// We always get the best matching passage and section in the source field
+			$innerHit = $innerHits['hits']['hits'][0];
+			$innerField = $innerHit['_nested']['field'];
+			foreach ( $innerHit['_source'] ?? [] as $field => $fragment ) {
+				if ( $fragment !== null ) {
+					$highlight["$innerField.$field"] = $fragment;
+				}
+			}
+			// Record the highlights if they exist
+			foreach ( $innerHit['highlight'] ?? [] as $field => $fragments ) {
 				if ( isset( $fragments[0] ) ) {
 					$highlight[$field] = $fragments[0];
 				}

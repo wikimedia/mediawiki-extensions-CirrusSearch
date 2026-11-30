@@ -54,7 +54,11 @@ module.exports = defineConfig( [
 		rules: {
 			...testRules,
 			'no-shadow': 'warn',
-			'es-x/no-array-string-prototype-at': 'warn',
+			// Node 20+ has .at(), and these rules flag chai's `.at` chain.
+			'es-x/no-array-prototype-at': 'off',
+			'es-x/no-string-prototype-at': 'off',
+			// Step patterns only match our own feature files.
+			'security/detect-unsafe-regex': 'off',
 			'n/no-process-exit': 'warn'
 		}
 	},

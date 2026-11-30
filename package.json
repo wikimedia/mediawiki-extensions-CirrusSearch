@@ -19,6 +19,7 @@
 		"@wdio/spec-reporter": "9.30.1",
 		"chai": "4.1.2",
 		"deepmerge": "2.0.1",
+		"eslint": "9.39.5",
 		"eslint-config-wikimedia": "0.33.1",
 		"grunt": "1.6.3",
 		"grunt-banana-checker": "0.13.0",

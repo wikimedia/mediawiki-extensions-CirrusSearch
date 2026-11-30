@@ -144,6 +144,7 @@ class SearchResultsPage extends Page {
 
 	/**
 	 * @param {string} filter
+	 * @return {Promise}
 	 */
 	async click_filter( filter ) {
 		const linkSel = `a=${ filter }`;

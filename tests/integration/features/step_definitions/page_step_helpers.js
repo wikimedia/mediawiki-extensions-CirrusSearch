@@ -56,6 +56,7 @@ class StepHelpers {
 		if ( isNullEdit ) {
 			text = fetchedText;
 		} else if ( text[ 0 ] === '@' ) {
+			// eslint-disable-next-line security/detect-non-literal-fs-filename
 			text = fs.readFileSync( path.join( articlePath, text.slice( 1 ) ) ).toString();
 		}
 		if ( options.append ) {
@@ -291,7 +292,7 @@ class StepHelpers {
 	 * over multiple indices (content/general).
 	 *
 	 * @param {string} title page title
-	 * @param redirectScope
+	 * @param {boolean} [redirectScope=false] return the doc of the redirect page, not of its target
 	 * @return {Promise} resolves to an array of indexed docs or null if title not indexed
 	 */
 	async getCirrusIndexedContent( title, redirectScope = false ) {

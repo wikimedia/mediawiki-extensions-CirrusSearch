@@ -85,12 +85,6 @@ class Util {
 	 * @return mixed
 	 */
 	public static function doPoolCounterWork( $type, $user, $workCallback, $busyErrorMsg = null, ?RequestLog $log = null ) {
-		global $wgCirrusSearchPoolCounterKey;
-
-		// By default the pool counter allows you to lock the same key with
-		// multiple types.  That might be useful but it isn't how Cirrus thinks.
-		// Instead, all keys are scoped to their type.
-
 		if ( !$user ) {
 			// We don't want to even use the pool counter if there isn't a user.
 			// Note that anonymous users are still users, this is most likely
@@ -100,18 +94,24 @@ class Util {
 			return $workCallback();
 		}
 
-		$key = "$type:$wgCirrusSearchPoolCounterKey";
+		// By default the pool counter allows you to lock the same key with
+		// multiple types.  That might be useful but it isn't how Cirrus thinks.
+		// Instead, all keys are scoped to their type.
+		$config = MediaWikiServices::getInstance()->getConfigFactory()->makeConfig( CirrusSearch::NAME );
+		$poolCounterKey = $config->get( CirrusConfigNames::PoolCounterKey );
+		$key = "$type:$poolCounterKey";
 
-		$errorCallback = static function ( Status $status ) use ( $key, $busyErrorMsg, $log ) {
+		$errorCallback = static function ( Status $status ) use ( $key, $busyErrorMsg, $log, $config ) {
 			$error = $status->getMessages()[0]->getKey();
 			if ( $log !== null ) {
 				$log->poolCounterEndAcquire( $error );
 			}
-
-			LoggerFactory::getInstance( LogChannel::DEFAULT )->warning(
-				"Pool error on {key}:  {error}",
-				[ 'key' => $key, 'error' => $error ]
-			);
+			if ( $error !== 'pool-queuefull' || $config->get( CirrusConfigNames::LogPoolCounterQueueFullErrors ) ) {
+				LoggerFactory::getInstance( LogChannel::DEFAULT )->warning(
+					"Pool error on {key}:  {error}",
+					[ 'key' => $key, 'error' => $error ]
+				);
+			}
 			if ( $error === 'pool-queuefull' ) {
 				return Status::newFatal( $busyErrorMsg ?: 'cirrussearch-too-busy-error' );
 			}
@@ -121,7 +121,7 @@ class Util {
 		// wrap some stats collection on the success/failure handlers
 		$startPoolWork = microtime( true );
 		if ( $log !== null ) {
-			$log->poolCounterStartAcquire( $type, $wgCirrusSearchPoolCounterKey );
+			$log->poolCounterStartAcquire( $type, $poolCounterKey );
 		}
 
 		$work = new PoolCounterWorkViaCallback( $type, $key, [

@@ -1910,3 +1910,10 @@ Default:
 
 Query dispatching profiles
 (see profiles/QueryDispatchProfiles.config.php)
+
+; $wgCirrusSearchLogPoolCounterQueueFullErrors
+
+Default:
+  $wgCirrusSearchLogPoolCounterQueueFullErrors = false;
+
+Log pool counter queue-full errors as a warning.

@@ -844,6 +844,10 @@
 		"CirrusSearchQueryDispatchProfiles": {
 			"description": "Set of custom query dispatch profiles.",
 			"value": []
+		},
+		"CirrusSearchLogPoolCounterQueueFullErrors": {
+			"description": "Log PoolCounter queue-full errors as a warning",
+			"value": false
 		}
 	},
 	"SearchMappings": {

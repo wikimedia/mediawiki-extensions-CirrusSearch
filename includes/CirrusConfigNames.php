@@ -892,6 +892,11 @@ class CirrusConfigNames {
 	 */
 	public const QueryDispatchProfiles = 'CirrusSearchQueryDispatchProfiles';
 
+	/**
+	 * Name constant for the CirrusSearchLogPoolCounterQueueFullErrors setting, for use with Config::get()
+	 */
+	public const LogPoolCounterQueueFullErrors = 'CirrusSearchLogPoolCounterQueueFullErrors';
+
 	// The following configuration variables are read by CirrusSearch but are NOT
 	// declared in extension.json (they have no registered default, are computed at
 	// runtime, or are optional profile overrides). They are listed here so this

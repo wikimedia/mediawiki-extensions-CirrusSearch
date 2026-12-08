@@ -1,0 +1,38 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-cirrus-config-dump-summary": "Copia de ła configurasion de CirrusSearch.",
+	"apihelp-cirrus-config-dump-param-prop": "Tipo de variàbiłi de configurasion da estrar",
+	"apihelp-cirrus-config-dump-example": "Otien na copia de ła configurasion de CirrusSearch.",
+	"apihelp-cirrus-mapping-dump-summary": "Copia de ła mapadura de CirrusSearch par sta wiki.",
+	"apihelp-cirrus-mapping-dump-example": "Otien na copia de ła mapadura de CirrusSearch par sta wiki.",
+	"apihelp-cirrus-settings-dump-summary": "Copia de łe inpostasion de CirrusSearch par sta wiki.",
+	"apihelp-cirrus-settings-dump-example": "Otien na copia de łe inpostasion de CirrusSearch par sta wiki.",
+	"apihelp-cirrus-profiles-dump-summary": "Copia dei profiłi de CirrusSearch par sta wiki.",
+	"apihelp-cirrus-profiles-dump-example": "Otien na copia dei profiłi de CirrusSearch par sta wiki.",
+	"apihelp-cirrus-profiles-dump-param-verbose": "Estrai el contegnùo dei profiłi",
+	"apihelp-query+cirrusdoc-summary": "Copia del documento de na voze de CirrusSearch dai server de riserca",
+	"apihelp-query+cirrusdoc-example": "Otien na copia de na singoła voze de CirrusSearch cusì cofà ła xe indezada al momento inte ła riserca.",
+	"apihelp-query+cirrusdoc-example-2": "Otien na copia de łe inpostasion de CirrusSearch par sta wiki co soło łe categorie che łe xe stae sełesionae co'l paràmetro 'includes'",
+	"apihelp-query+cirrusdoc-param-includes": "Definisi cuałi canpi che ga da èsar retornà da ła riserca.",
+	"apihelp-query+cirrusbuilddoc-summary": "Copia del documento de na voze de CirrusSearch dai server del database",
+	"apihelp-query+cirrusbuilddoc-example": "Otien na copia de na singoła voze de CirrusSearch jenerada dal database.",
+	"apihelp-query+cirrusbuilddoc-param-builders": "Tipo de dati da estrar",
+	"apihelp-query+cirrusbuilddoc-param-limiterprofile": "Profiło da doparar par łimitar ła dimension del documento",
+	"apierror-cirrus-requesttoolong": "Ła richiesta de riserca par prefiso ła gera pì łonga de ła łonghesa màsima consentìa. ($1 &gt; $2)",
+	"apihelp-query+compsuggestbuilddoc-param-method": "El mètodo de puntejo da doparar",
+	"apierror-compsuggestbuilddoc-bad-method": "Mètodo de puntejo mìa conosesto",
+	"apihelp-query+cirruscompsuggestbuilddoc-summary": "Copia del documento doparà dal sujeridor de conpletamento",
+	"apihelp-query+cirruscompsuggestbuilddoc-example": "Otien na copia del documento doparà dal sujeridor de conpletamento",
+	"apihelp-query+cirruscompsuggestbuilddoc-param-method": "Fornisi el nome de un mètodo de puntejo da doparar dal sujeridor de conpletamento",
+	"apihelp-cirrus-check-sanity-summary": "El dà un resoconto de ła coretesa de un intervało de ID de pàjina inte l'ìndeze de riserca",
+	"apihelp-cirrus-check-sanity-param-cluster": "El cluster de riserca dove controłar i ìndezi",
+	"apihelp-cirrus-check-sanity-param-from": "ID de ła pàjina da dove scominsiar el controło",
+	"apihelp-cirrus-check-sanity-param-limit": "El nùmaro de ID de pàjina da controłar",
+	"apihelp-cirrus-check-sanity-param-sequenceid": "El nùmaro de volte che sto insieme de ID de pàjina el xe stà controłà",
+	"apihelp-cirrus-check-sanity-param-rerenderfrequency": "Nùmaro de controłi dopo i cuałi na pàjina ła ga da èsar vizuałizada de novo. In baze al sequenceid fornìo.",
+	"apiwarn-cirrus-ignore-revisions": "Xe stà fornìa pì de na version par na pàjina. Vegnarà retornada soło ła version pì resente."
+}

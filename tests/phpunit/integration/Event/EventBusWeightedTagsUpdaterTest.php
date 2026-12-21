@@ -15,7 +15,6 @@ use MediaWiki\Page\PageRecord;
 use MediaWiki\Page\WikiPage;
 use MediaWiki\Page\WikiPageFactory;
 use MediaWiki\Settings\Source\Format\YamlFormat;
-use MediaWiki\Tests\MockWikiMapTrait;
 use MediaWiki\Title\TitleFormatter;
 use PHPUnit\Framework\Constraint\TraversableContainsEqual;
 use PHPUnit\Framework\MockObject\MockObject;
@@ -24,8 +23,6 @@ use PHPUnit\Framework\MockObject\MockObject;
  * @coversDefaultClass \CirrusSearch\EventBusWeightedTagsUpdater
  */
 class EventBusWeightedTagsUpdaterTest extends CirrusIntegrationTestCase {
-	use MockWikiMapTrait;
-
 	private EventBusWeightedTagsUpdater $updater;
 	/**
 	 * @var EventBusFactory&object&MockObject
@@ -60,7 +57,6 @@ class EventBusWeightedTagsUpdaterTest extends CirrusIntegrationTestCase {
 
 		$this->markTestSkippedIfExtensionNotLoaded( 'EventBus' );
 
-		$this->mockWikiMap();
 		$this->mockEventBusFactory = $this->createMock( EventBusFactory::class );
 		$this->mockWikiPageFactory = $this->createMock( WikiPageFactory::class );
 

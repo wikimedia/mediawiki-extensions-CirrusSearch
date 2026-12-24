@@ -1,0 +1,38 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-cirrus-config-dump-summary": "CirrusSearch ترتیب دا ڈمپ۔",
+	"apihelp-cirrus-config-dump-param-prop": "ڈمپ کرݨ کیتے ترتیب متغیراں دی قسم",
+	"apihelp-cirrus-config-dump-example": "CirrusSearch ترتیب دا ڈمپ گھنو۔",
+	"apihelp-cirrus-mapping-dump-summary": "ایں وکی کیتے CirrusSearch میپنگ دا ڈمپ۔",
+	"apihelp-cirrus-mapping-dump-example": "ایں وکی کیتے CirrusSearch میپنگ دا ڈمپ گھنو۔",
+	"apihelp-cirrus-settings-dump-summary": "ایں وکی کیتے CirrusSearch سیٹنگاں دا ڈمپ۔",
+	"apihelp-cirrus-settings-dump-example": "ایں وکی کیتے CirrusSearch سیٹنگاں دا ڈمپ گھنو۔",
+	"apihelp-cirrus-profiles-dump-summary": "ایں وکی کیتے CirrusSearch پروفائلاں دا ڈمپ۔",
+	"apihelp-cirrus-profiles-dump-example": "ایں وکی کیتے CirrusSearch پروفائلاں دا ڈمپ گھنو۔",
+	"apihelp-cirrus-profiles-dump-param-verbose": "پروفائلاں دا مواد ڈمپ کرو",
+	"apihelp-query+cirrusdoc-summary": "ڳول سروراں توں CirrusSearch مضمون دستاویز دا ڈمپ",
+	"apihelp-query+cirrusdoc-example": "ہک CirrusSearch مضمون دا ڈمپ گھنو جیویں جو فی الحال ڳول وچ اشاریہ بند ہے۔",
+	"apihelp-query+cirrusdoc-example-2": "ایں وکی کیتے CirrusSearch سیٹنگاں دا ڈمپ صرف انہاں زمراں نال گھنو جیہڑے 'includes' پیرامیٹر نال چݨے ڳئے ہن",
+	"apihelp-query+cirrusdoc-param-includes": "متعین کرو کہ کہڑے فیلڈ ڳول ولوں واپس کرݨے ہن۔",
+	"apihelp-query+cirrusbuilddoc-summary": "ڈیٹا بیس سروراں توں CirrusSearch مضمون دستاویز دا ڈمپ",
+	"apihelp-query+cirrusbuilddoc-example": "ڈیٹا بیس توں بݨائی ڳئی ہک CirrusSearch مضمون دا ڈمپ گھنو۔",
+	"apihelp-query+cirrusbuilddoc-param-builders": "کڈھݨ آلے ڈیٹا دی قسم",
+	"apihelp-query+cirrusbuilddoc-param-limiterprofile": "دستاویز دے سائز کوں محدود کرݨ ویلھے ورتݨ آلا پروفائل",
+	"apierror-cirrus-requesttoolong": "سابقہ ڳول درخواست ودھ توں ودھ اجازت آلے لمبائی توں لمبی ہئی۔ ($1 &gt; $2)",
+	"apihelp-query+compsuggestbuilddoc-param-method": "ورتݨ آلا اسکورنگ طریقہ",
+	"apierror-compsuggestbuilddoc-bad-method": "نامعلوم اسکورنگ طریقہ",
+	"apihelp-query+cirruscompsuggestbuilddoc-summary": "تکمیل تجویز کنندہ ولوں ورتی ویندی دستاویز دا ڈمپ",
+	"apihelp-query+cirruscompsuggestbuilddoc-example": "تکمیل تجویز کنندہ ولوں ورتی ویندی دستاویز دا ڈمپ گھنو",
+	"apihelp-query+cirruscompsuggestbuilddoc-param-method": "تکمیل تجویز کنندہ ولوں ورتݨ کیتے اسکور طریقے دا ناں ݙیو",
+	"apihelp-cirrus-check-sanity-summary": "ڳول اشاریے وچ صفحہ شناختاں دی رینج دی درستگی دی رپورٹ ݙیندے",
+	"apihelp-cirrus-check-sanity-param-cluster": "او ڳول کلسٹر جیندے اشاریے جانچݨے ہن",
+	"apihelp-cirrus-check-sanity-param-from": "صفحہ شناخت جتھوں جانچ شروع کرݨی ہے",
+	"apihelp-cirrus-check-sanity-param-limit": "جانچݨ آلیاں صفحہ شناختاں دی تعداد",
+	"apihelp-cirrus-check-sanity-param-sequenceid": "صفحہ شناختاں دا ایہہ سیٹ کتنی واری جانچیا ڳیا ہے",
+	"apihelp-cirrus-check-sanity-param-rerenderfrequency": "جانچاں دی تعداد جیندے بعد صفحہ دوبارہ پیش کرݨا چاہیدا ہے۔ ݙتے ڳئے sequenceid دی بنیاد تے۔",
+	"apiwarn-cirrus-ignore-revisions": "ہک صفحے کیتے ہک توں ودھ نظرثانی ݙتی ڳئی۔ صرف سب توں تازہ نظرثانی واپس کیتی ویسی۔"
+}

@@ -60,7 +60,7 @@
 	"cirrussearch-feature-deepcat-timeout": "گہری ونکی ڳول ویلا ختم تھی ڳیا۔ غالباً ونکی دیاں ٻہوں زیادہ ذیلی ونکیاں ہن",
 	"cirrussearch-feature-deepcat-toomany": "گہری ونکی استفسار ٻہوں زیادہ ونکیاں واپس کیتیاں۔ صرف ونکیاں دا ہک ذیلی مجموعہ لاگو کیتا ڳیا ہے۔",
 	"cirrussearch-feature-deepcat-invalid-title": "ݙتا ڳیا زمرہ درست کائنی۔",
-	"cirrussearch-feature-pageid-invalid-id": "غلط صفحہ {{PLURAL:$2|ID|ID}}: $1",
+	"cirrussearch-feature-pageid-invalid-id": "غلط صفحہ {{PLURAL:$2|ID}}: $1",
 	"cirrussearch-feature-invalid-date-range": "ݙتی ڳئی تاریخ درست شکل وچ کائنی۔ مہربانی کر تے سال (<code>YYYY</code>)، مہینہ (<code>YYYY-MM</code>)، ݙین٘ہ (<code>YYYY-MM-DD</code>)، یا <code>now-2d</code> یا <code>today-1y</code> وانگوں نسبتی ویلے دے اظہار کیتے پچھاݨیاں ڳئیاں شکلاں ورتو۔",
 	"cirrussearch-incategory-feature-no-valid-categories": "'$1' کوں کوئی درست زمرے کائنی ݙتے ڳئے۔",
 	"cirrussearch-mlt-feature-no-valid-titles": "'$1' کوں کوئی درست عنوان کائنی ݙتے ڳئے۔",

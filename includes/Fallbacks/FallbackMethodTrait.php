@@ -23,8 +23,8 @@ trait FallbackMethodTrait {
 	 * @param CirrusSearchResultSet $resultSet
 	 * @param int $threshold (defaults to 1).
 	 *
-	 * @see \ISearchResultSet::getInterwikiResults()
-	 * @see \ISearchResultSet::SECONDARY_RESULTS
+	 * @see ISearchResultSet::getInterwikiResults()
+	 * @see ISearchResultSet::SECONDARY_RESULTS
 	 * @return bool
 	 */
 	public function resultsThreshold( CirrusSearchResultSet $resultSet, $threshold = 1 ) {

@@ -3,7 +3,6 @@
 namespace CirrusSearch;
 
 use MediaWiki\Hook\PageMoveCompleteHook;
-use MediaWiki\Linker\LinkTarget;
 use MediaWiki\Logging\ManualLogEntry;
 use MediaWiki\Page\Hook\PageDeleteCompleteHook;
 use MediaWiki\Page\Hook\PageDeleteHook;
@@ -13,6 +12,7 @@ use MediaWiki\Permissions\Authority;
 use MediaWiki\Revision\RevisionRecord;
 use MediaWiki\Storage\EditResult;
 use MediaWiki\Storage\Hook\PageSaveCompleteHook;
+use MediaWiki\Title\LinkTarget;
 use MediaWiki\User\UserIdentity;
 use StatusValue;
 

@@ -8,6 +8,7 @@ use CirrusSearch\CrossSearchStrategy;
 use CirrusSearch\Parser\AST\ParsedQuery;
 use CirrusSearch\SearchConfig;
 use MediaWiki\MainConfigNames;
+use MediaWiki\Search\SearchEngine;
 
 /**
  * A search query, it contains all the necessary information to build and send a query to the backend.
@@ -16,7 +17,7 @@ use MediaWiki\MainConfigNames;
 class SearchQuery {
 	/**
 	 * Identifier for the fulltext SearchEngine entry point
-	 * @see \SearchEngine::searchText()
+	 * @see SearchEngine::searchText()
 	 */
 	public const SEARCH_TEXT = 'searchText';
 

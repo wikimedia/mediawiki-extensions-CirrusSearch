@@ -2,17 +2,19 @@
 
 namespace CirrusSearch\Profile;
 
+use MediaWiki\Context\IContextSource;
+
 /**
  * Overrider that generates a name from a template and
  * contextual information from the profile request.
  * Known "context values" are:
- * - "language": defaults to language code from \IContextSource::getLanguage()
- * @see \IContextSource::getLanguage()
+ * - "language": defaults to language code from IContextSource::getLanguage()
+ * @see IContextSource::getLanguage()
  */
 class ContextualProfileOverride implements SearchProfileOverride {
 	/**
 	 * Language code context, defaults to current context language
-	 * @see \IContextSource::getLanguage()
+	 * @see IContextSource::getLanguage()
 	 */
 	public const LANGUAGE = 'language';
 

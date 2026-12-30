@@ -5,6 +5,7 @@ namespace CirrusSearch\Parser\AST;
 use CirrusSearch\CrossSearchStrategy;
 use CirrusSearch\Parser\AST\Visitor\KeywordNodeVisitor;
 use CirrusSearch\Parser\ParsedQueryClassifiersRepository;
+use MediaWiki\Search\SearchEngine;
 use Wikimedia\Assert\Assert;
 
 /**
@@ -200,13 +201,13 @@ class ParsedQuery {
 	/**
 	 * Determine the actual namespaces required for this query to run
 	 * assuming that $namespaces is the list of namespaces initially requested
-	 * usually set <code>\SearchEngine::setNamespaces()</code>.
+	 * usually set <code>SearchEngine::setNamespaces()</code>.
 	 *
 	 * @param int[]|null $namespaces initial namespaces
 	 * @param int[]|null $additionalRequiredNamespaces additional namespaces required (by ContextualFilters)
 	 * @return int[] the list of namespaces that have to be queried,
 	 * empty array means all namespaces
-	 * @see \SearchEngine::setNamespaces()
+	 * @see SearchEngine::setNamespaces()
 	 * @see self::getRequiredNamespaces()
 	 * @see self::getNamespaceHeader()
 	 * @see \CirrusSearch\Query\Builder\ContextualFilter::requiredNamespaces()

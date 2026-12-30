@@ -25,6 +25,7 @@ use MediaWiki\Revision\RevisionRecord;
 use MediaWiki\Revision\SlotRecord;
 use MediaWiki\RevisionDelete\Hook\ArticleRevisionVisibilitySetHook;
 use MediaWiki\Status\Status;
+use MediaWiki\Title\LinkTarget;
 use MediaWiki\Title\Title;
 use MediaWiki\Upload\Hook\UploadCompleteHook;
 use MediaWiki\Upload\UploadBase;
@@ -339,8 +340,8 @@ class ChangeListener extends PageChangeTracker implements
 
 	/**
 	 * When we've moved a Title from A to B.
-	 * @param \MediaWiki\Linker\LinkTarget $old Old title
-	 * @param \MediaWiki\Linker\LinkTarget $new New title
+	 * @param LinkTarget $old Old title
+	 * @param LinkTarget $new New title
 	 * @param \MediaWiki\User\UserIdentity $user User who did the move
 	 * @param int $pageid Database ID of the page that's been moved
 	 * @param int $redirid Database ID of the created redirect
